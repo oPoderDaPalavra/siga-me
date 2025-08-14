@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>O Poder da Palavra</title>
+  <style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgb(20, 39, 65);
+  padding: 10px 20px;
+  color: white;
+}
+
+nav {
+  display: flex;
+  gap: 25px;
+  
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+img{
+  width: 100%;
+}
+aside{
+  text-align: center;
+  background-color: rgb(196, 196, 93);
+}
+
+footer{
+  background-color:rgb(20, 39, 65) ;
+  color: white;
+}
+footer h2 , p{
+  text-align: center;
+}
+ .whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  border-radius: 50%;
+  z-index: 1000;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);}
+
+
+/* Botão hamburguer */
+.hamburguer {
+  display: none;
+  font-size: 26px;
+  background: none;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+/* Responsivo */
+@media (max-width: 600px) {
+  nav {
+    display: none;
+    flex-direction: column;
+    background:rgb(20, 39, 65);
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 100%;
+  }
+
+  nav.show {
+    display: flex;
+  }
+
+  .hamburguer {
+    display: block;
+  }
+}
+</style>
+</head>
+<body>
+  <header>
+    <div class="logo">Menu</div>
+    <button class="hamburguer" onclick="toggleMenu()">☰</button>
+    <nav id="menu">
+      <a href="#">Bíblia</a>
+      <a href="#">Esboços</a>
+      <a href="#">Personagens</a>
+      <a href="#">Curso</a>
+      <a href="#">Mapas</a>
+      <a href="#">Ilustrações</a>
+      <a href="#">Concordância</a>
+    </nav>
+  </header>
+  <section>
+    <img src="logotipo.jpg">
+  </section>
+   <aside>
+     <h2>Estude a Bíblia</h2>
+     <h3>Venha aprender mais da bíblia </h3>
+     <h3>Apresentamos vários motivos</h3> 
+     <p><b>Devocional e  Inspirador</b><br>
+     <u>Alimente Sua Fé </u>=Estude a Bíblia e Experimente um Novo Nível de Intimidade com Deus
+     </p>
+     <p><b>Acadêmico e Teológico</b><br>
+     <u>Estudos Bíblicos Profundos e Relevantes</u>= Conhecimento, Contexto e Verdade à Luz das Escrituras
+     </p>
+     <p><b>Simples e Acolhedor</b><br>
+     <u>Venha Aprender a Bíblia Conosco</u> =Conteúdo Claro, Direto e Edificante para Sua Vida
+     </p>
+     <p><b>Jovem e Moderno</b><br>
+     <u>A Bíblia Como Você Nunca Viu </u>= Estudo Fácil, Rápido e Impactante para o Seu Dia a Dia
+     </p>
+     <p><b>Chamativo e Evangelístico</b><br>
+     <u>Explore as Escrituras</u>= Encontre a Verdade. Viva com Propósito. </p>
+    </aside>
+   <footer>
+     <h2>Créditos</h2>
+     <p>Este trabalho tem a finalidade de divulgar as mensagens bíblicas. Ficarei muito agradecido com 
+      sua apreciação ,pois tenho este desejo de aperfeiçoar este trabalho e poder apresentar algo ainda melhor
+      ,que seja capaz de impulsionar vidas a conhecer mais da bíblia.<br> Atenciosamente <b>Ev. Rodrigo Kowalski</b> </p>
+    </footer>
+    <a class="whatsapp-float" href="https://wa.me/5551981555460" target="_blank"><img width="60" height="60" src="https://img.icons8.com/fluency/48/whatsapp.png" alt="whatsapp"/></a>
+  <script >
+    function toggleMenu() {
+  const menu = document.getElementById('menu');
+  menu.classList.toggle('show');
+}
+  </script>
+</body>
+</html>
